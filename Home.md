@@ -88,23 +88,23 @@ graph LR
 
 | Section | Description | Link |
 | :--- | :--- | :--- |
-| **Product Overview** | Mission, philosophy, and high-level workflows | [[Product Overview|01-Product-Overview]] |
-| **Features & Subsystems** | Detailed breakdown of all 14 core OS modules | [[Features|02-Features]] |
-| **System Architecture** | Technical design, Next.js server actions, boundaries | [[Architecture|03-Architecture]] |
-| **Codebase Tour** | File structure, subsystem locations, conventions | [[Codebase Tour|04-Codebase-Tour]] |
-| **Domain Model** | Entity relationships, data schemas, relational models | [[Domain Model|05-Domain-Model]] |
-| **Database Architecture** | Supabase setup, RLS policies, 26 migration files | [[Database Architecture|06-Database]] |
-| **Security & Privacy** | Threat model, authentication, passkeys, RLS | [[Security Model|07-Security]] |
-| **Financial System** | Integer-cent arithmetic and cashflow calculations | [[Financial System|08-Financial-System]] |
-| **Consequence Engine** | State machine, commitment breaches, and waivers | [[Consequence System|09-Consequence-System]] |
-| **External Integrations** | GitHub, LeetCode, Codeforces, Google Calendar | [[External Integrations|10-Integrations]] |
-| **Development Guide** | Prerequisites, setup, commands, offline testing | [[Development Guide|11-Development]] |
-| **Testing & Quality** | 56-suite domain test matrix, linting, typechecking | [[Testing & QA Matrix|12-Testing]] |
-| **CI/CD Pipeline** | GitHub Actions workflows and quality gates | [[CI Pipeline|13-CI-CD]] |
-| **Production Deployment** | Production runbook, Vercel edge deployment | [[Production Deployment|14-Deployment]] |
-| **Contributing** | Open-source onboarding, canonical issues (#52–#71) | [[Contributing Guide|15-Contributing]] |
-| **Troubleshooting** | Common issues, database recursion, setup fixes | [[Troubleshooting|20-Troubleshooting]] |
-| **FAQ** | Frequently asked technical and product questions | [[FAQ|21-FAQ]] |
+| **Product Overview** | Mission, philosophy, and high-level workflows | [Product Overview](01-Product-Overview) |
+| **Features & Subsystems** | Detailed breakdown of all 14 core OS modules | [Features & Subsystems](02-Features) |
+| **System Architecture** | Technical design, Next.js server actions, boundaries | [System Architecture](03-Architecture) |
+| **Codebase Tour** | File structure, subsystem locations, conventions | [Codebase Tour](04-Codebase-Tour) |
+| **Domain Model** | Entity relationships, data schemas, relational models | [Domain Model](05-Domain-Model) |
+| **Database Architecture** | Supabase setup, RLS policies, 26 migration files | [Database Architecture](06-Database) |
+| **Security & Privacy** | Threat model, authentication, passkeys, RLS | [Security Model](07-Security) |
+| **Financial System** | Integer-cent arithmetic and cashflow calculations | [Financial System](08-Financial-System) |
+| **Consequence Engine** | State machine, commitment breaches, and waivers | [Consequence Engine](09-Consequence-System) |
+| **External Integrations** | GitHub, LeetCode, Codeforces, Google Calendar | [External Integrations](10-Integrations) |
+| **Development Guide** | Prerequisites, setup, commands, offline testing | [Development Guide](11-Development) |
+| **Testing & Quality** | 56-suite domain test matrix, linting, typechecking | [Testing & QA Matrix](12-Testing) |
+| **CI/CD Pipeline** | GitHub Actions workflows and quality gates | [CI/CD Pipeline](13-CI-CD) |
+| **Production Deployment** | Production runbook, Vercel edge deployment | [Production Deployment](14-Deployment) |
+| **Contributing** | Open-source onboarding, canonical issues (#52–#71) | [Contributing Guide](15-Contributing) |
+| **Troubleshooting** | Common issues, database recursion, setup fixes | [Troubleshooting](20-Troubleshooting) |
+| **FAQ** | Frequently asked technical and product questions | [FAQ](21-FAQ) |
 
 ---
 
@@ -115,4 +115,4 @@ PACT OS maintains a curated **20 Canonical Beginner Issues (#52–#71)** catalog
 - **5–30 Minute Execution**: Self-contained and beginner-friendly.
 - **100% Local Offline Verification**: Verified with `npm test`.
 
-See the [[Contributing Guide|15-Contributing]] and [[Contributor Journey|16-Contributor-Journey]] to start contributing.
+See the [Contributing Guide](15-Contributing) and [Contributor Journey](16-Contributor-Journey) to start contributing.
