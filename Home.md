@@ -1,4 +1,4 @@
-# PACT OS — Personal Productivity & Accountability System
+# PACT OS - Personal Productivity & Accountability System
 
 > **Turn Intent Into Discipline.** A production-grade, local-first personal productivity and accountability OS built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and PostgreSQL via Supabase.
 
