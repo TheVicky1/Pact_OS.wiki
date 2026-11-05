@@ -6,22 +6,40 @@
 
 ## 🌱 Welcome Contributors!
 
-PACT OS is an open-source project welcoming developers of all experience levels. We maintain a dedicated **Curated 20 Beginner Issue Catalog (#52–#71)** designed specifically for first-time contributors.
+PACT OS is an open-source project welcoming developers of all experience levels. We maintain an extensive **Curated Beginner Issue Factory of 360+ Issues across 9 Catalogs (Batches 1–11)** specifically structured for first-time contributors.
+
+Every merged pull request is permanently honored in our [Contributors Hall of Fame](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) (55 community contributors and growing)!
 
 ---
 
 ## ⚡ The Micro-Contribution Standard
 
-Every issue in our beginner catalog adheres to strict principles:
+Every issue in our beginner catalogs adheres to strict principles:
 
 1. **Single-File Scope**: Every beginner issue is strictly bounded to **1 file** (or a documentation pairing).
 2. **5–30 Minute Completion**: Can be completed in one sitting with basic TypeScript / React or Markdown knowledge.
-3. **Zero Production Risk**: Zero database schema changes, zero authentication changes, and zero risk to security boundaries.
-4. **100% Offline Local Verification**: Validated locally with `npm test` without needing cloud credentials.
+3. **Zero Production Risk**: Zero database schema migrations, zero authentication changes, and zero risk to financial states.
+4. **100% Offline Local Verification**: Validated locally with `npm test` across 112 test suites without needing cloud credentials.
 
 ---
 
-## 📌 Canonical Beginner Issues Range (#52–#71)
+## 📂 Active Beginner Issue Catalogs
+
+| Catalog Document | Issue Range | Focus Area | Count |
+| :--- | :---: | :--- | :---: |
+| [**Issues #717–#752 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_BEGINNER_ISSUES_717_752.md) | `#717–#752` | Behavioral design, health, audio & utility engines | **29 Issues** |
+| [**Issues #671–#685 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_HACKTOBERFEST_ISSUES_671_685.md) | `#671–#685` | Shannon entropy, geohash, decision fatigue, secret sharing | **15 Issues** |
+| [**Issues #661–#670 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_HACKTOBERFEST_ISSUES_661_670.md) | `#661–#670` | If-Then triggers, temptation bundling, breathing cycles | **10 Issues** |
+| [**Issues #655–#659 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_HACKTOBERFEST_ISSUES_655_659.md) | `#655–#659` | Focus cognitive recovery, Gini inequality, Yerkes-Dodson | **5 Issues** |
+| [**Issues #564–#608 Micro-Tasks**](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3Ahacktoberfest) | `#564–#608` | Micro-utilities, currency formatters, Luhn verification | **45 Issues** |
+| [**Issues #187–#204 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_HIGH_IMPACT_ISSUES_187_204.md) | `#187–#204` | Natural language parsing, Gemini AI, iCal export, local store | **18 Issues** |
+| [**Issues #166–#185 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_BEGINNER_ISSUES_166_185.md) | `#166–#185` | UI badges, modal ergonomics, timezone edge cases | **20 Issues** |
+| [**Issues #140–#164 Catalog**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_BEGINNER_ISSUES_140_164.md) | `#140–#164` | Accessibility focus rings, ARIA tags, unit tests | **25 Issues** |
+| [**Issues #52–#71 Master Range**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/GITHUB_BEGINNER_ISSUES.md) | `#52–#71` | Core foundational beginner contributions | **20 Issues** |
+
+---
+
+## 📌 Canonical Foundation Issues (#52–#71)
 
 | GitHub Issue | Type | Subsystem | Target File |
 | :---: | :---: | :--- | :--- |
@@ -52,7 +70,7 @@ Every issue in our beginner catalog adheres to strict principles:
 
 ```mermaid
 graph TD
-    Find[1. Find Issue #52-#71] --> Claim[2. Comment to Claim]
+    Find[1. Find Open Issue] --> Claim[2. Comment to Claim]
     Claim --> Fork[3. Fork & Create Branch]
     Fork --> Code[4. Implement Change]
     Code --> Test[5. Local Test: npm test]
@@ -60,15 +78,26 @@ graph TD
     PR --> Merge[7. Review & Merge]
 ```
 
-1. **Pick an Issue**: Select an unassigned issue from `#52–#71` labeled `good first issue`.
-2. **Claim the Issue**: Comment on the GitHub issue to express your intent to work on it.
+1. **Pick an Issue**: Select an unassigned issue from our catalogs labeled `good first issue` or `hacktoberfest`.
+2. **Claim the Issue**: Leave a comment on the GitHub issue (e.g. *"I'd like to work on this issue!"*) so we can assign it to you.
 3. **Branch Creation**: Create a descriptive feature branch:
    `git checkout -b fix/issue-61-modal-padding`
 4. **Local Verification**: Execute quality checks:
-   `npm test`
+   ```bash
+   # Run all 112 domain test suites
+   npm test
+
+   # Run your specific test suite
+   npm run test:file -- tests/<filename>.test.ts
+
+   # Check TypeScript & Lint
+   npm run typecheck
+   npm run lint
+   ```
 5. **Conventional Commits**: Format commit messages cleanly:
-   `ui(tasks): improve mobile bottom sheet padding in task form modal`
-6. **Submit PR**: Open a PR referencing your issue (`Fixes #61`).
+   `feat(tasks): improve mobile bottom sheet padding in task form modal`
+6. **Submit PR**: Open a PR referencing your issue (`Fixes #61` or `Closes #745`).
+7. **Permanent Hall of Fame**: Once merged, your contribution is permanently recognized in [CONTRIBUTORS.md](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md)!
 
 ---
 

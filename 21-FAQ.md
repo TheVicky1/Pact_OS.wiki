@@ -20,10 +20,10 @@
 ## 💻 Development & Contribution Questions
 
 ### Q: Do I need cloud Supabase credentials to run tests?
-**A**: No! All 56 domain unit test suites run **100% offline** locally in under 5 seconds. You do not need a live Supabase account or cloud credentials to develop and run tests.
+**A**: No! All 112 domain unit test suites run **100% offline** locally in under 5 seconds. You do not need a live Supabase account or cloud credentials to develop and run tests.
 
 ### Q: Where can I find beginner-friendly issues?
-**A**: We maintain a **Curated 20 Beginner Issue Catalog (#52–#71)** labeled `good first issue` on GitHub. See our [[Contributing Guide|15-Contributing]].
+**A**: We maintain a **Curated 360+ Beginner Issue Factory across 9 catalogs (Batches 1–11, including #717–#752)** labeled `good first issue` and `hacktoberfest` on GitHub. See our [[Contributing Guide|15-Contributing]].
 
 ### Q: What files must NOT be modified by beginner PRs?
 **A**:
@@ -43,3 +43,6 @@
 
 ### Q: How are deadlines enforced safely across timezones?
 **A**: All database timestamps are stored in UTC (`TIMESTAMPTZ`). Day boundaries are converted deterministically using the user's IANA timezone (`profiles.timezone`). Critical deadline evaluations are performed server-side via cron (`/api/cron/sweep-deadlines`).
+
+### Q: How are community contributors recognized?
+**A**: Every merged pull request is permanently honored in [CONTRIBUTORS.md](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) and on the official [GitHub Contributors Graph](https://github.com/TheVicky1/Pact_OS/graphs/contributors). We celebrate all contributions across engineering, accessibility, documentation, and QA!

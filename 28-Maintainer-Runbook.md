@@ -7,7 +7,7 @@
 ## 🛡️ Maintainer Responsibilities & PR Review SLA
 
 1. **24-Hour PR Review Target**: Respond to incoming community Pull Requests within 24 hours.
-2. **Quality Gate Verification**: Confirm that all 8 CI quality gates (`tsc`, `eslint`, 56 test suites, link audit, secret scan, Next.js build, issue audit, protected migrations diff) pass before merging.
+2. **Quality Gate Verification**: Confirm that all 8 CI quality gates (`tsc`, `eslint`, 112 test suites, link audit, secret scan, Next.js build, issue audit, protected migrations diff) pass before merging.
 3. **Protected Boundary Enforcement**: Reject any PR that modifies frozen database migrations (`supabase/migrations/*`) or alters RLS policies without prior approval.
 
 ---

@@ -8,8 +8,8 @@
 
 PACT OS follows [Semantic Versioning 2.0.0](https://semver.org/):
 - **MAJOR** (`v1.0.0`): Breaking database schema changes or incompatible domain state machine overhauls.
-- **MINOR** (`v0.1.0`): New feature modules, API endpoints, or external connectors.
-- **PATCH** (`v0.1.1`): Bug fixes, UI polish, accessibility enhancements, or documentation updates.
+- **MINOR** (`v0.2.0`): New feature modules, API endpoints, or external connectors.
+- **PATCH** (`v0.2.1`): Bug fixes, UI polish, accessibility enhancements, or documentation updates.
 
 ---
 
@@ -23,7 +23,7 @@ npm run release:check
 ```
 
 The script validates:
-1. All 56 domain unit test suites PASS.
+1. All 112 domain unit test suites PASS (100% pass rate).
 2. TypeScript strict mode typechecks with 0 errors.
 3. ESLint passes with 0 warnings or errors.
 4. Relative Markdown link audit validates 100% of links.
@@ -34,6 +34,14 @@ The script validates:
 ---
 
 ## 🏷️ Release History
+
+### `v0.2.0` — Hacktoberfest & Community Release
+- **Issue Factory Scaling**: Expanded to 91 micro-task issues across 11 batches, with 9 master catalog documents covering 360+ issues.
+- **Multi-Device Delta Replication**: Lamport logical clocks, sync deltas table, and PWA background sync recovery.
+- **Daily Sunset Ritual**: Evening closure flow, task triage (carry forward / backlog / discard), and account data purge governance.
+- **Production Resilience**: Sliding-window rate limiters across AUTH, API, WEBHOOK, and CRON tiers.
+- **Community Expansion**: 55 community contributors honored in `CONTRIBUTORS.md`.
+- **Test Matrix Growth**: 112 complete test suites running 100% offline.
 
 ### `v0.1.0` — Initial Open Source Community Launch
 - Initial open-source release of PACT OS.

@@ -20,7 +20,7 @@ Pact_OS/
 │   ├── lib/                           # Core domain math, utility engines, and Supabase client
 │   └── types/                         # Shared TypeScript interfaces & domain contracts
 ├── supabase/                          # Database schema, migrations, RLS policies
-├── tests/                             # 56 domain unit & integration test suites
+├── tests/                             # 112 domain unit & integration test suites
 ├── next.config.mjs                    # Next.js configuration & header security
 ├── package.json                       # Dependencies & npm scripts
 └── tsconfig.json                      # Strict TypeScript compiler options

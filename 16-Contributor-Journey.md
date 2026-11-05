@@ -9,7 +9,7 @@
 ```mermaid
 graph TD
     Landing[1. Land on Repository] --> Guide[2. Read Contributor Guide]
-    Guide --> Catalog[3. Browse Catalog #52-#71]
+    Guide --> Catalog[3. Browse Catalogs #52-#752]
     Catalog --> Claim[4. Claim Issue on GitHub]
     Claim --> Setup[5. Local Setup & Branch]
     Setup --> Edit[6. Make Micro-Contribution]
@@ -30,7 +30,7 @@ Contributors enter via the main `README.md` or GitHub Topics (`good-first-issue`
 Contributors visit `docs/CONTRIBUTING-BEGINNERS.md` or the Wiki [[Contributing Guide|15-Contributing]] to understand micro-contribution standards.
 
 ### Stage 3: Selecting a Canonical Issue
-Choose an issue from the verified range **#52–#71** matching your interest:
+Choose an issue from our verified issue catalogs (spanning **#52–#752**) matching your interest:
 - **Documentation**: #52, #53, #54, #55, #56
 - **Copy & Copywriting**: #57, #58
 - **UI / Styling**: #59, #60, #61, #62
@@ -61,7 +61,7 @@ Modify **only** the single target file specified in the issue description. Avoid
 ### Stage 8: Local Validation
 Execute quality verification commands:
 ```bash
-npm test              # 56/56 domain test suites pass
+npm test              # 112/112 domain test suites pass
 npm run lint          # 0 ESLint errors
 npm run typecheck     # 0 TypeScript type errors
 ```

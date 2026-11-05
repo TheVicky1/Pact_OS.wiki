@@ -13,7 +13,7 @@ graph TD
     PR[Pull Request Opened / Updated] --> Gate[Quality Gates Workflow]
     Gate --> TypeScript[tsc --noEmit]
     Gate --> ESLint[eslint src/]
-    Gate --> UnitTests[npm test 56/56 Suites]
+    Gate --> UnitTests[npm test 112/112 Suites]
     Gate --> LinkAudit[scratch/check-links.mjs]
     Gate --> SecretScan[scratch/secret-scan.mjs]
 
@@ -27,7 +27,7 @@ graph TD
 
 | Workflow | File | Trigger | Responsibility |
 | :--- | :--- | :--- | :--- |
-| **Continuous Integration** | `.github/workflows/main.yml` | `push`, `pull_request` | Runs TypeScript, ESLint, 56 domain test suites, Next.js build |
+| **Continuous Integration** | `.github/workflows/main.yml` | `push`, `pull_request` | Runs TypeScript, ESLint, 112 domain test suites, Next.js build |
 | **PR Verification** | `.github/workflows/pr-check.yml` | `pull_request` | Runs strict quality gates and link audits on incoming PRs |
 | **Dependency Audit** | `.github/workflows/security.yml` | `schedule`, `workflow_dispatch` | Audits dependencies for high/critical security vulnerabilities |
 | **Welcome Workflow** | `.github/workflows/pr-welcome.yml` | `pull_request_target` | Greets first-time contributors with helpful guidance |

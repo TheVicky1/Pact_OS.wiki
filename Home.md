@@ -80,7 +80,7 @@ graph LR
 2. **Server-Authoritative Time**: Server clock evaluates all deadlines (`deadline_at`) to prevent client clock manipulation.
 3. **Row Level Security (RLS)**: 100% of database tables enforce `auth.uid() = user_id`.
 4. **Frozen Database Migrations**: 26/26 PostgreSQL database migrations are frozen and protected.
-5. **Testing & QA Matrix**: Validated against 56 domain test suites with 0 lint or type errors.
+5. **Testing & QA Matrix**: Validated against 112 domain test suites with 0 lint or type errors.
 
 ---
 
@@ -102,13 +102,13 @@ graph LR
 | **Discipline Velocity Math** | Velocity scoring formulas and streak multipliers | [Velocity Math](27-Discipline-Intelligence-and-Analytics) |
 | **Data Portability & Sync** | Offline queue and sanitized account exports | [Data Portability](26-Data-Portability-and-Sync) |
 | **Development Guide** | Prerequisites, setup, commands, offline testing | [Development Guide](11-Development) |
-| **Testing & Quality** | 56-suite domain test matrix, linting, typechecking | [Testing & QA Matrix](12-Testing) |
+| **Testing & Quality** | 112-suite domain test matrix, linting, typechecking | [Testing & QA Matrix](12-Testing) |
 | **API & Route Handlers** | Complete API directory and cron security specs | [API Reference](25-API-and-Route-Handlers) |
 | **Performance Optimization** | Server components, DB indexes, Web Audio synth | [Performance Specs](23-Performance-Optimization) |
 | **User Flows & UX** | Speed-first task commitment & Sunday review UX | [User Flows](24-User-Flows-and-UX) |
 | **CI/CD Pipeline** | GitHub Actions workflows and quality gates | [CI/CD Pipeline](13-CI-CD) |
 | **Production Deployment** | Production runbook, Vercel edge deployment | [Production Deployment](14-Deployment) |
-| **Contributing** | Open-source onboarding, canonical issues (#52–#71) | [Contributing Guide](15-Contributing) |
+| **Contributing** | Open-source onboarding, 360+ issues (#52–#752) | [Contributing Guide](15-Contributing) |
 | **Maintainer Governance** | Maintainer SLA, PR review rules, issue factory | [Maintainer Guide](28-Maintainer-Runbook) |
 | **Troubleshooting** | Common issues, database recursion, setup fixes | [Troubleshooting](20-Troubleshooting) |
 | **FAQ** | Frequently asked technical and product questions | [FAQ](21-FAQ) |
@@ -117,9 +117,13 @@ graph LR
 
 ## 🌱 Open Source & Community
 
-PACT OS maintains a curated **20 Canonical Beginner Issues (#52–#71)** catalog following the **Micro-Contribution Standard**:
-- **Single-File Scope**: Bounded to 1 file or documentation pairing.
-- **5–30 Minute Execution**: Self-contained and beginner-friendly.
-- **100% Local Offline Verification**: Verified with `npm test`.
+PACT OS maintains a curated **360+ Beginner & Micro-Task Issue Factory across 9 catalogs (Batches 1–11, including #717–#752)** following the **Micro-Contribution Standard**:
+- **Single-File Scope**: Every micro-task is strictly bounded to 1 file (or a documentation pairing).
+- **5–30 Minute Execution**: Self-contained, algorithmic, behavioral, or documentation tasks.
+- **Zero Production Risk**: No database migrations, no auth changes, no financial state risk.
+- **100% Local Offline Verification**: Verified locally with `npm test` across all 112 test suites.
 
-See the [Contributing Guide](15-Contributing) and [Contributor Journey](16-Contributor-Journey) to start contributing.
+### 🏛️ Contributors Hall of Fame (55 Total Community Contributors)
+Every merged pull request is permanently honored in [CONTRIBUTORS.md](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) and on the [GitHub Contributors Graph](https://github.com/TheVicky1/Pact_OS/graphs/contributors).
+
+See the [Contributing Guide](15-Contributing) and [Contributor Journey](16-Contributor-Journey) to start contributing!

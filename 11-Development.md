@@ -58,10 +58,10 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 | **Development Server** | `npm run dev` | Starts Next.js development server on port 3000 |
 | **Typecheck** | `npm run typecheck` | Executes `tsc --noEmit` across entire codebase |
 | **ESLint Check** | `npm run lint` | Runs Next.js ESLint static analysis |
-| **Run Unit Tests** | `npm test` | Runs all 56 domain test suites offline (< 5s duration) |
+| **Run Unit Tests** | `npm test` | Runs all 112 domain test suites offline (< 5s duration) |
 | **Markdown Link Audit** | `node scratch/check-links.mjs` | Audits 100% of relative Markdown documentation links |
 | **Secret Scan** | `node scratch/secret-scan.mjs` | Scans repository for leaked credentials or keys |
-| **Issue Audit** | `node scratch/check-issues-audit.mjs` | Audits 20/20 beginner issue target files |
+| **Issue Audit** | `node scratch/check-issues-audit.mjs` | Audits canonical beginner issue target files |
 | **Production Build** | `npm run build` | Compiles production Next.js App Router bundle |
 
 ---
@@ -69,4 +69,4 @@ NEXT_PUBLIC_APP_URL=http://localhost:3000
 ## ⚡ 100% Offline Testing Reassurance
 
 > [!NOTE]
-> All 56 domain unit test suites run **100% offline** without needing a live Supabase database or cloud network connection. Test mocks simulate PostgreSQL databases and external APIs locally in under 5 seconds.
+> All 112 domain unit test suites run **100% offline** without needing a live Supabase database or cloud network connection. Test mocks simulate PostgreSQL databases and external APIs locally in under 5 seconds.

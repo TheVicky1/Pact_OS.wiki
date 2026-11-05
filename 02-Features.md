@@ -115,3 +115,54 @@ The Task Engine allows users to schedule, prioritize, and track action items:
 
 - **Full Data Export**: Export user data as a sanitized ZIP archive containing JSON/CSV datasets.
 - **Privacy Sanitization**: Strips session tokens, OAuth keys, and password hashes prior to archive generation.
+
+---
+
+## 👥 15. Multi-Party Accountability Circles & Pledges (`/app/accountability/circles`)
+
+- **Circle Governance**: Create or join accountability circles with explicit role matrices (`owner`, `accountability_partner`, `member`, `observer`).
+- **Cryptographic Invitations**: Secure 32-byte hex token generation with SHA-256 hash storage and expiry verification.
+- **Charity Pledges**: Automated financial pledges with micro-consequence escrow state transitions upon deadline breach.
+- **Peer Attestation**: Voting consensus rules (unanimous or majority) to verify subjective commitments honestly.
+
+---
+
+## 🛡️ 16. Production Resilience & Rate Limiting (`src/lib/security/rate-limiter.ts`)
+
+- **Sliding-Window Token Bucket**: Multi-tier rate limiting across `AUTH`, `API`, `PROOF_SYNC`, `WEBHOOK`, and `CRON` tiers.
+- **IP Spoofing Defense**: Safe client IP resolution with reverse-proxy header validation.
+- **Structured Observability**: Zero-trust JSON logger with automated redaction for secrets, bearer tokens, and private consequence descriptions.
+
+---
+
+## 🌅 17. Daily Sunset & Shutdown Ritual Engine (`/app/sunset`)
+
+- **4-Step Evening Closure**: Guided evening flow reviewing daily scorecard, triaging incomplete tasks, writing reflections, and locking tomorrow's commitments.
+- **Task Triage Actions**: Carry forward to tomorrow, move to backlog, or discard with friction logging.
+- **Account Governance & Danger Zone**: Full GDPR-compliant account data deletion with cryptographic phrase confirmation.
+
+---
+
+## 🔄 18. Multi-Device Delta Replication Protocol (`src/lib/offline/`)
+
+- **Lamport Logical Clocks**: Monotonic sync cursors tracking client-server mutation sequences.
+- **Background Sync API**: Progressive Web App Service Worker background sync listener (`pact-sync-deltas`) with automatic reconnect recovery.
+- **Evidence Staging Cache**: Client-side offline evidence staging with strict quotas (5MB/file, 25MB total) and SHA-256 checksums.
+
+---
+
+## 🧠 19. Discipline Intelligence & Anti-Burnout Engine (`src/lib/discipline/`)
+
+- **Deterministic Insights**: Privacy-preserving heuristics analyzing cognitive load, habit fatigue, velocity decline, and task friction.
+- **Anti-Burnout Advisory**: Proactive warnings when user commits beyond healthy capacity thresholds.
+- **Enterprise SSO Integration**: SAML 2.0 and OIDC authentication engine with domain matching and role mapping.
+
+---
+
+## ⚡ 20. Behavioral Design & Micro-Task Utility Engines (`src/lib/*`)
+
+PACT OS features 91 specialized behavioral, algorithmic, and statistical utilities built across 11 Hacktoberfest micro-task batches:
+- **Discipline Psychology**: Brian Tracy's Eat-The-Frog priority ranker (`frog-score.ts`), Dr. BJ Fogg's $B = \text{MAP}$ diagnostic (`fogg-behavior-model.ts`), and Decision Fatigue choice budget allocator (`decision-fatigue.ts`).
+- **Habit Formation**: James Clear habit stacking anchor compatibility (`habit-stacking.ts`), non-linear habit elasticity recovery model (`habit-elasticity.ts`), and Seinfeld "Don't Break the Chain" streak evaluator (`chain-streak.ts`).
+- **Data & Security**: Gustavo Niemeyer Geohash encoder (`geohash.ts`), Luhn algorithm bond check digit validator (`luhn-validator.ts`), Base58 token codec (`base58.ts`), and URL-safe slug generator (`slug-generator.ts`).
+- **Focus & Chronobiology**: Nathaniel Kleitman Ultradian 90-minute rhythm peak finder (`ultradian-rhythm.ts`), 20-20-20 rule eye strain cadence scheduler (`micro-break.ts`), and Mel Robbins 5-second rule countdown ignition (`five-second-rule.ts`).
