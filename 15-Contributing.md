@@ -1,14 +1,22 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+
 # 15. Contributor Guide & Onboarding
 
 > Complete guide for first-time and experienced open-source contributors joining PACT OS.
+
+</div>
 
 ---
 
 ## 🌱 Welcome Contributors!
 
-PACT OS is an open-source project welcoming developers of all experience levels. We maintain an extensive **Curated Beginner Issue Factory of 360+ Issues across 9 Catalogs (Batches 1–11)** specifically structured for first-time contributors.
+**PACT OS** is an open-source **TypeScript / Next.js / React** project welcoming developers, students, designers, and technical writers of all experience levels. We maintain a **Curated Beginner Issue Factory of 360+ Issues across 9+ Catalogs** specifically structured for first-time contributors and Hacktoberfest participants.
 
-Every merged pull request is permanently honored in our [Contributors Hall of Fame](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) (55 community contributors and growing)!
+Every merged pull request is permanently honored in our [Contributors Hall of Fame](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) (**67+ community contributors** and growing)!
+
+👉 [**Browse Live Good First Issues**](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [**Browse Hacktoberfest Issues**](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3Ahacktoberfest) · [**Beginner's Walkthrough**](https://github.com/TheVicky1/Pact_OS/blob/main/docs/CONTRIBUTING-BEGINNERS.md)
 
 ---
 
@@ -16,10 +24,34 @@ Every merged pull request is permanently honored in our [Contributors Hall of Fa
 
 Every issue in our beginner catalogs adheres to strict principles:
 
-1. **Single-File Scope**: Every beginner issue is strictly bounded to **1 file** (or a documentation pairing).
+1. **Single-File Scope**: Every beginner issue is strictly bounded to **1 source file** (+ its unit test file or documentation pairing).
 2. **5–30 Minute Completion**: Can be completed in one sitting with basic TypeScript / React or Markdown knowledge.
 3. **Zero Production Risk**: Zero database schema migrations, zero authentication changes, and zero risk to financial states.
-4. **100% Offline Local Verification**: Validated locally with `npm test` across 112 test suites without needing cloud credentials.
+4. **100% Offline Local Verification**: Validated locally with `npm test` across **112 test suites** without needing cloud credentials.
+5. **Fast Maintainer Reviews**: First-time contributor PRs receive priority review (target turnaround under **48 hours**).
+
+---
+
+## 🚀 8-Step Contributor Quick Start
+
+1. **Pick an Issue**: Browse open [**Good First Issues**](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22).
+2. **Claim It**: Leave a comment (e.g., *"I'd like to work on this!"*) so a maintainer can assign it to you.
+3. **Fork & Clone**: Fork `TheVicky1/Pact_OS` and clone your fork (`git clone https://github.com/<your-username>/Pact_OS.git`).
+4. **Create a Branch**: `git checkout -b feat/issue-123-short-name`.
+5. **Make the Change**: Implement the module/fix following the issue specification.
+6. **Verify Locally**: Run `npm run lint`, `npm run typecheck`, and `npm test`.
+7. **Open a Pull Request**: Push your branch and link the issue (`Closes #123`).
+8. **Review & Merge**: Automated CI checks and maintainers will review and guide your PR to merge!
+
+```mermaid
+graph TD
+    Find[1. Find Open Issue] --> Claim[2. Comment to Claim]
+    Claim --> Fork[3. Fork & Create Branch]
+    Fork --> Code[4. Implement Change]
+    Code --> Test[5. Local Test: npm test]
+    Test --> PR[6. Submit Pull Request]
+    PR --> Merge[7. Review & Merge]
+```
 
 ---
 
@@ -63,46 +95,3 @@ Every issue in our beginner catalogs adheres to strict principles:
 | [#69](https://github.com/TheVicky1/Pact_OS/issues/69) | `Test` | Habit Streaks Test | `tests/habits-routines.test.ts` |
 | [#70](https://github.com/TheVicky1/Pact_OS/issues/70) | `Test` | Weekly Review Test | `tests/weekly-review.test.ts` |
 | [#71](https://github.com/TheVicky1/Pact_OS/issues/71) | `Test` | Notifications Test | `tests/notifications.test.ts` |
-
----
-
-## 🛠️ Step-by-Step Contribution Workflow
-
-```mermaid
-graph TD
-    Find[1. Find Open Issue] --> Claim[2. Comment to Claim]
-    Claim --> Fork[3. Fork & Create Branch]
-    Fork --> Code[4. Implement Change]
-    Code --> Test[5. Local Test: npm test]
-    Test --> PR[6. Submit Pull Request]
-    PR --> Merge[7. Review & Merge]
-```
-
-1. **Pick an Issue**: Select an unassigned issue from our catalogs labeled `good first issue` or `hacktoberfest`.
-2. **Claim the Issue**: Leave a comment on the GitHub issue (e.g. *"I'd like to work on this issue!"*) so we can assign it to you.
-3. **Branch Creation**: Create a descriptive feature branch:
-   `git checkout -b fix/issue-61-modal-padding`
-4. **Local Verification**: Execute quality checks:
-   ```bash
-   # Run all 112 domain test suites
-   npm test
-
-   # Run your specific test suite
-   npm run test:file -- tests/<filename>.test.ts
-
-   # Check TypeScript & Lint
-   npm run typecheck
-   npm run lint
-   ```
-5. **Conventional Commits**: Format commit messages cleanly:
-   `feat(tasks): improve mobile bottom sheet padding in task form modal`
-6. **Submit PR**: Open a PR referencing your issue (`Fixes #61` or `Closes #745`).
-7. **Permanent Hall of Fame**: Once merged, your contribution is permanently recognized in [CONTRIBUTORS.md](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md)!
-
----
-
-## 🚫 Protected Files (DO NOT MODIFY)
-
-- `supabase/migrations/*` (All 26 SQL migration files are frozen)
-- `src/lib/money.ts` core integer arithmetic logic
-- Row Level Security (RLS) policies

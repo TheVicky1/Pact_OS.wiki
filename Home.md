@@ -1,57 +1,117 @@
-# PACT OS — Personal Productivity & Accountability System
+<div align="center">
 
-> **Turn Intent Into Discipline.** A production-grade, local-first personal productivity and accountability OS built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, and PostgreSQL via Supabase.
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo — Personal Operating System" width="96" height="96" />
+
+# PACT OS — Open-Source Personal Operating System
+
+**A System for Keeping Promises to Yourself.**  
+*Turn Intent Into Discipline.*
+
+[![Live App](https://img.shields.io/badge/Live_App-pact--os.vercel.app-000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://pact-os.vercel.app)
+[![CI](https://github.com/TheVicky1/Pact_OS/actions/workflows/ci.yml/badge.svg)](https://github.com/TheVicky1/Pact_OS/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-d4af37.svg?style=for-the-badge)](https://github.com/TheVicky1/Pact_OS/blob/main/LICENSE)
+[![Good First Issues](https://img.shields.io/github/issues/TheVicky1/Pact_OS/good%20first%20issue?style=for-the-badge&color=7057ff&label=Good%20First%20Issues)](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
+[![Hacktoberfest 2026](https://img.shields.io/badge/Hacktoberfest-2026-ff79c6.svg?style=for-the-badge&logo=hacktoberfest&logoColor=white)](https://hacktoberfest.com/)
+[![Contributors](https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
+
+[![Next.js](https://img.shields.io/badge/Next.js-16.3-050505.svg?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19.2-050505.svg?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-050505.svg?style=for-the-badge&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-050505.svg?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
+[![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-050505.svg?style=for-the-badge&logo=supabase&logoColor=3ECF8E)](https://supabase.com/)
+
+<br />
+
+**[Live Demo](https://pact-os.vercel.app)** · **[Video Walkthrough](https://drive.google.com/drive/folders/1xGLSrxhbWLSaos2wKePvCGBnK0MoVRdQ?usp=sharing)** · **[Quick Start](#-quick-start--self-hosting)** · **[Core Features](#-14-integrated-subsystems)** · **[Architecture](#%EF%B8%8F-production-technology-stack)** · **[Good First Issues](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)** · **[FAQ](21-FAQ)**
+
+</div>
 
 ---
 
 ## ⚡ What is PACT OS?
 
-PACT OS is a unified personal operating system designed to bridge the gap between setting ambitious goals and consistently executing daily actions. It provides time-blocked planning, integer-cent financial ledger discipline, habit streak tracking, deep work focus timers, and a server-authoritative commitment engine with real-world consequence bindings.
+**PACT OS** is an open-source, self-hostable **Personal Operating System** built with **Next.js 16**, **React 19**, **TypeScript 5 (Strict Mode)**, **Tailwind CSS v4**, and **Supabase PostgreSQL**. Designed to close the gap between intention and execution, PACT OS unifies **time-blocked daily planning**, **habit & streak engines**, **deep work Pomodoro timers with offline Web Audio**, **integer-cents financial ledgers**, **objective proof-of-work verification** (GitHub, LeetCode, Codeforces, Google Calendar), and **server-authoritative accountability contracts**.
+
+> *"Intent is easy. Execution is difficult."*  
+> Most productivity apps, to-do lists, and habit trackers encourage **passive accumulation**. PACT OS replaces passive checklists with **enforceable deadlines, confidential consequences, and real-world proof verification**.
 
 ```mermaid
 graph TD
-    A[User Intent & Goals] --> B[Time-Blocked Commitment]
-    B --> C{Deadline Resolution}
-    C -->|Verified Complete| D[Streak Momentum & Analytics]
-    C -->|Deadline Missed| E[Activated Consequence State Machine]
+    A[Strategic Goals & Intent] --> B[Time-Blocked Commitment]
+    B --> C{Server-Authoritative Deadline}
+    C -->|Proof Verified / Completed| D[Streak Momentum & Discipline Analytics]
+    C -->|Deadline Missed| E[Automated Consequence State Machine]
 ```
 
 ---
 
-## 🎯 The Problem
+## 🎯 Why PACT OS?
 
-Traditional productivity tools suffer from **passive tracking**:
-- Tasks can be infinitely postponed without friction or accountability.
-- Financial trackers rely on floating-point approximations causing rounding inaccuracies.
-- Focus tools depend on external streaming audio services causing privacy leaks.
-- Productivity platforms lack proof-of-work integration with real-world developer tools.
-
-## 🧠 The Idea & Core Philosophy
-
-PACT OS introduces **Server-Authoritative Commitments**:
-1. **Binding Deadlines**: Commitments carry explicit, non-bypassable deadlines.
-2. **Consequence Sealing**: Default consequences are sealed to commitments and triggered automatically upon deadline expiration.
-3. **Integer-Cent Math**: Currency is strictly calculated in integer cents to guarantee financial ledger precision.
-4. **Local-First & Offline**: Deep work audio and local caching run 100% offline without telemetry.
+| Traditional To-Do & Productivity Apps | PACT OS (Personal Operating System) |
+| :--- | :--- |
+| Tasks can be postponed endlessly with zero friction | **Server-Authoritative Deadlines** with binding consequence states |
+| Floating-point finance trackers suffer rounding drift | **Integer-Cents Ledger** (`amount_cents` `bigint`) with zero float math |
+| Focus timers stream external audio and leak telemetry | **100% Offline Web Audio Synthesizer** built on native `AudioContext` |
+| Self-reported "done" buttons without verification | **Proof-of-Work Connectors** for GitHub, LeetCode, Codeforces & Google Calendar |
+| Closed-source SaaS lock-in | **MIT Licensed & Self-Hostable** via Docker, Vercel, and Supabase |
 
 ---
 
-## ✨ Implemented Modules & Capabilities
+## ✨ 14 Integrated Subsystems
 
-| Module | Core Capability | Architectural Highlight |
+PACT OS combines 14 cohesive subsystems inside an **Obsidian & PACT Gold** executive interface:
+
+| Subsystem | Core Capabilities | Architectural Highlight |
 | :--- | :--- | :--- |
-| 🛡️ **Accountability & Commitments** | Binding deadline commitments with consequence state machine | Confidential payload masking & resolution engine |
-| 📋 **Tasks & Timeblocking** | Speed-first commitment modal (< 5s submission) & day planner | Local-to-UTC timezone conversions |
-| 🎯 **Strategic Goals & Projects** | Multi-level goal hierarchy with progress tracking | Structured parent-child relationships |
-| 🔄 **Habits & Routines** | Recurrence loops, streak multipliers & leap-year math | Server-side day-boundary calculations |
-| 💰 **Financial Ledger** | Zero-float cashflow, expense categories & budget limits | Integer-cents arithmetic (`amount_cents`) |
-| ⏱️ **Focus Engine** | Deep work session timer with Web Audio soundscape synth | Offline native `AudioContext` synthesizer |
-| 📊 **Analytics & Velocity** | Completion rates, streak velocity & discipline metrics | Aggregate server-side metric computation |
-| 📅 **Calendar & Schedule** | Bi-directional Google Calendar sync & schedule view | External OAuth token refresh handling |
-| 📝 **Weekly Review** | Structured Sunday reflection & ritual planning | 5-step guided reflection workflow |
-| 🔔 **Notification Dispatcher** | Multi-channel notifications & deadline alerts | Priority-queued delivery dispatcher |
-| 🔗 **External Proof Connectors** | Proof-of-work verification for GitHub, LeetCode & Codeforces | Server-validated GraphQL/REST payloads |
-| 🔑 **Passkey & Security** | WebAuthn passkey registration & RLS security model | Row Level Security on 100% of tables |
+| **Command Center** | Daily situational dashboard, 3D celestial planetary hero, `Cmd+K` search | Server-rendered metrics + low-latency client state |
+| **Tasks & Backlog** | Priority matrix, duration estimates, bulk actions, speed-sealing | Speed-first commitment modal (`< 5s` capture) |
+| **Time-Blocking Planner** | Day, Week, and Month views with drag-and-drop scheduling | Deterministic local-to-UTC IANA timezone math |
+| **Goals & Milestones** | Multi-level strategic targets linked to scoped projects | Parent-child progress rollups & target deadlines |
+| **Projects** | Deliverable containers grouping tasks and phase completion | Scoped execution tracking across sprints |
+| **Accountability Engine** | Binding commitments with confidential consequences & max 2 waivers/week | Automated state machine & payload masking |
+| **Deep Work Focus Timer** | Pomodoro & Flow intervals, deep work logging, ambient focus soundscapes | Zero-dependency Web Audio `AudioContext` synth |
+| **Habits & Routines** | Morning Kickoff / Evening Wind-down templates, streak engines | Server-side day-boundary & leap-year safe math |
+| **Finance & Cash Flow** | Transaction ledger, recurring expenses, budget ceiling alerts | Strict integer-cents arithmetic (`src/lib/money.ts`) |
+| **Weekly Review** | 5-step guided Sunday reflection & priority calibration ritual | Structured review state & carryover automation |
+| **Analytics & Scoring** | Follow-through velocity, completion ratios, discipline trends | Server-computed behavioral & velocity scoring |
+| **Integrations & Proofs** | Bi-directional Google Calendar OAuth sync + GitHub, LeetCode, Codeforces | Server-validated GraphQL/REST proof connectors |
+| **Autonomous Sweeper** | Background cron (`/api/cron/sweep-deadlines`) for expired deadlines | Timing-safe `CRON_SECRET` & grace-period evaluation |
+| **Settings & Portability** | Profile, timezone, WebAuthn passkeys, RFC 4180 ZIP/JSON/CSV exports | Row Level Security (RLS) on 100% of user tables |
+
+---
+
+## 🚀 Quick Start & Self-Hosting
+
+### Option 1: Local Development (Zero Cloud DB Required for Tests)
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/TheVicky1/Pact_OS.git
+cd Pact_OS
+
+# 2. Install reproducible dependencies (Node.js v20+ & npm v10+)
+npm ci
+
+# 3. Copy local environment template
+cp .env.example .env.local
+
+# 4. Start the Next.js development server
+npm run dev
+```
+
+Verify locally with `npm run lint`, `npm run typecheck`, `npm test` (runs **112 offline test suites** in seconds), and `npm run build`.
+
+### Option 2: Self-Host with Docker & Docker Compose
+
+```bash
+# Build and start containerized PACT OS
+docker compose up -d --build
+
+# Verify health endpoint
+curl -I http://localhost:3000/api/health
+```
+
+> 👉 Full walkthroughs: [[Local Development Guide|11-Development]] · [[Production Deployment & Docker Runbook|14-Deployment]] · [[Troubleshooting|20-Troubleshooting]]
 
 ---
 
@@ -59,71 +119,80 @@ PACT OS introduces **Server-Authoritative Commitments**:
 
 ```mermaid
 graph LR
-    UI[Next.js 16 + React 19] --> Actions[Server Actions + Zod v4]
+    UI[Next.js 16 + React 19 + Tailwind v4] --> Actions[Server Actions + Zod v4]
     Actions --> DB[(Supabase PostgreSQL 15+)]
     Actions --> RLS[Row Level Security]
-    UI --> WebAudio[Web Audio Focus Synth]
-    DB --> Cron[Vercel & Supabase pg_cron]
+    UI --> WebAudio[Offline Web Audio Synth]
+    DB --> Cron[Vercel Cron & pg_cron Sweeper]
 ```
 
-- **Frontend**: Next.js 16 (App Router), React 19, TypeScript (Strict Mode)
-- **Styling & Motion**: Tailwind CSS v4, Glassmorphism token design system, Framer Motion
-- **Database & Security**: PostgreSQL 15+ via Supabase, Row Level Security (RLS), `@supabase/ssr`
-- **Validation**: Zod (v4) strict schema validation on 100% of Server Actions
-- **Audio & Offline**: Native Web Audio API synthesizer (`AudioContext`), Service Worker offline caching
+- **Framework**: Next.js 16 (App Router, React Server Components, Server Actions) & React 19
+- **Language & Validation**: TypeScript 5 (Strict Mode) & Zod v4 schemas on 100% of mutations
+- **Styling & Motion**: Tailwind CSS v4, Obsidian (`#050505`) & PACT Gold (`#D4AF37`) tokens, Framer Motion, Lucide React
+- **Database & Auth**: Supabase PostgreSQL 15+, `@supabase/ssr` cookie auth, WebAuthn passkeys, 100% RLS coverage
+- **Testing & CI**: Automated GitHub Actions quality gates, secret scanner, dependency audit, and 112+ unit/security suites
 
 ---
 
-## 🔐 Core Engineering Principles
+## 📚 Complete Wiki Directory
 
-1. **Integer-Cents Financial Math**: Zero floating-point math for currency calculations (`src/lib/money.ts`).
-2. **Server-Authoritative Time**: Server clock evaluates all deadlines (`deadline_at`) to prevent client clock manipulation.
-3. **Row Level Security (RLS)**: 100% of database tables enforce `auth.uid() = user_id`.
-4. **Frozen Database Migrations**: 26/26 PostgreSQL database migrations are frozen and protected.
-5. **Testing & QA Matrix**: Validated against 112 domain test suites with 0 lint or type errors.
+### 🧭 Product, UX & Design
+| Page | What You'll Learn |
+| :--- | :--- |
+| [[01. Product Overview\|01-Product-Overview]] | Mission, execution-gap philosophy, commitment hierarchy, and core workflows |
+| [[02. Features & Subsystems\|02-Features]] | Deep dive into all 14 PACT OS modules |
+| [[22. Design System\|22-Design-System]] | Obsidian canvas, specular borders, PACT Gold palette, 3D celestial hero |
+| [[24. User Flows & UX\|24-User-Flows-and-UX]] | Speed-first `<5s` commitment capture & Sunday Weekly Review ritual |
+| [[21. FAQ\|21-FAQ]] | Answers on self-hosting, offline testing, architecture, and contributing |
+
+### ⚙️ Architecture, Data & Security
+| Page | What You'll Learn |
+| :--- | :--- |
+| [[03. System Architecture\|03-Architecture]] | Next.js App Router boundaries, Server Actions, and data flow |
+| [[04. Codebase Tour\|04-Codebase-Tour]] | Directory map (`src/app`, `src/features`, `src/lib`, `supabase`, `tests`) |
+| [[05. Domain Model\|05-Domain-Model]] | Entities, relationships, and TypeScript contracts |
+| [[06. Database Architecture\|06-Database]] | Supabase PostgreSQL schema, indexes, and 26 frozen migrations |
+| [[07. Security & Privacy\|07-Security]] | Threat model, 28-point security matrix, RLS, and passkeys |
+| [[08. Financial System\|08-Financial-System]] | Integer-cents (`amount_cents`) ledger math & budget rules |
+| [[09. Consequence Engine\|09-Consequence-System]] | Deadline state machine, breach escalation, and waiver quotas |
+| [[10. External Integrations\|10-Integrations]] | Google Calendar OAuth sync + GitHub, LeetCode, and Codeforces proofs |
+| [[25. API & Route Handlers\|25-API-and-Route-Handlers]] | Route handlers, `/api/health`, export endpoints, and `/api/cron/sweep-deadlines` |
+| [[26. Data Portability & Sync\|26-Data-Portability-and-Sync]] | Offline queue & sanitized RFC 4180 ZIP/JSON/CSV account exports |
+| [[27. Discipline Velocity Math\|27-Discipline-Intelligence-and-Analytics]] | Velocity scoring formulas, behavioral engines, and streak multipliers |
+
+### 🛠️ Developers, Testing & Operations
+| Page | What You'll Learn |
+| :--- | :--- |
+| [[11. Development Guide\|11-Development]] | Prerequisites, `.env.local`, developer scripts, and offline testing |
+| [[12. Testing & QA Matrix\|12-Testing]] | 112-suite domain & security test matrix and verification scripts |
+| [[13. CI/CD Pipeline\|13-CI-CD]] | GitHub Actions quality gates, link checks, and secret scanning |
+| [[14. Production Deployment\|14-Deployment]] | Docker self-hosting, Vercel Edge deployment, and Supabase push |
+| [[23. Performance Optimization\|23-Performance-Optimization]] | RSC caching, DB indexing, and zero-network Web Audio synthesis |
+| [[20. Troubleshooting\|20-Troubleshooting]] | Fixes for common local setup, build, RLS, and Git issues |
+
+### 🌱 Open Source, Community & Governance
+| Page | What You'll Learn |
+| :--- | :--- |
+| [[15. Contributing Guide\|15-Contributing]] | 8-step quick start, micro-contribution standard, and 360+ curated issues |
+| [[16. Contributor Journey\|16-Contributor-Journey]] | From first issue claim to merged PR and Hall of Fame |
+| [[17. GitHub Community\|17-GitHub-Community]] | Discussions, labels taxonomy, and community standards |
+| [[18. Project Roadmap\|18-Roadmap]] | Completed milestones and upcoming product roadmap |
+| [[19. Releases & History\|19-Releases]] | Semantic versioning and release history |
+| [[28. Maintainer Runbook\|28-Maintainer-Runbook]] | PR review checklist, triage SLA, and issue factory governance |
 
 ---
 
-## 🚀 Explore the PACT OS Wiki
+## 🌱 Open Source & Beginner-Friendly Contributions
 
-| Section | Description | Link |
-| :--- | :--- | :--- |
-| **Product Overview** | Mission, philosophy, and high-level workflows | [Product Overview](01-Product-Overview) |
-| **Features & Subsystems** | Detailed breakdown of all 14 core OS modules | [Features & Subsystems](02-Features) |
-| **System Architecture** | Technical design, Next.js server actions, boundaries | [System Architecture](03-Architecture) |
-| **Design System** | Obsidian dark tokens, glassmorphism, gold accents | [Design System](22-Design-System) |
-| **Codebase Tour** | File structure, subsystem locations, conventions | [Codebase Tour](04-Codebase-Tour) |
-| **Domain Model** | Entity relationships, data schemas, relational models | [Domain Model](05-Domain-Model) |
-| **Database Architecture** | Supabase setup, RLS policies, 26 migration files | [Database Architecture](06-Database) |
-| **Security & Privacy** | Threat model, authentication, passkeys, RLS | [Security Model](07-Security) |
-| **Financial System** | Integer-cent arithmetic and cashflow calculations | [Financial System](08-Financial-System) |
-| **Consequence Engine** | State machine, commitment breaches, and waivers | [Consequence Engine](09-Consequence-System) |
-| **External Integrations** | GitHub, LeetCode, Codeforces, Google Calendar | [External Integrations](10-Integrations) |
-| **Discipline Velocity Math** | Velocity scoring formulas and streak multipliers | [Velocity Math](27-Discipline-Intelligence-and-Analytics) |
-| **Data Portability & Sync** | Offline queue and sanitized account exports | [Data Portability](26-Data-Portability-and-Sync) |
-| **Development Guide** | Prerequisites, setup, commands, offline testing | [Development Guide](11-Development) |
-| **Testing & Quality** | 112-suite domain test matrix, linting, typechecking | [Testing & QA Matrix](12-Testing) |
-| **API & Route Handlers** | Complete API directory and cron security specs | [API Reference](25-API-and-Route-Handlers) |
-| **Performance Optimization** | Server components, DB indexes, Web Audio synth | [Performance Specs](23-Performance-Optimization) |
-| **User Flows & UX** | Speed-first task commitment & Sunday review UX | [User Flows](24-User-Flows-and-UX) |
-| **CI/CD Pipeline** | GitHub Actions workflows and quality gates | [CI/CD Pipeline](13-CI-CD) |
-| **Production Deployment** | Production runbook, Vercel edge deployment | [Production Deployment](14-Deployment) |
-| **Contributing** | Open-source onboarding, 360+ issues (#52–#752) | [Contributing Guide](15-Contributing) |
-| **Maintainer Governance** | Maintainer SLA, PR review rules, issue factory | [Maintainer Guide](28-Maintainer-Runbook) |
-| **Troubleshooting** | Common issues, database recursion, setup fixes | [Troubleshooting](20-Troubleshooting) |
-| **FAQ** | Frequently asked technical and product questions | [FAQ](21-FAQ) |
+PACT OS is built to be one of the most welcoming **TypeScript / Next.js** repositories for first-time and experienced contributors alike:
+
+- **⚡ Zero-Database Local Verification**: Run all **112 test suites** offline with `npm test` — no cloud credentials needed.
+- **🎯 Micro-Contribution Standard**: **360+ scoped issues** across 9+ curated catalogs — most require editing **1 source file + 1 test file** in 5–30 minutes.
+- **🚀 Fast Maintainer Reviews**: Priority review turnaround (target under 48 hours).
+- **🏛️ Permanent Recognition**: **67+ contributors** honored in [`CONTRIBUTORS.md`](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) and the [GitHub Contributors Graph](https://github.com/TheVicky1/Pact_OS/graphs/contributors).
+
+👉 **[Browse Good First Issues](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)** · **[Read the Contributing Guide](15-Contributing)** · **[Star PACT OS on GitHub](https://github.com/TheVicky1/Pact_OS)**
 
 ---
 
-## 🌱 Open Source & Community
-
-PACT OS maintains a curated **360+ Beginner & Micro-Task Issue Factory across 9 catalogs (Batches 1–11, including #717–#752)** following the **Micro-Contribution Standard**:
-- **Single-File Scope**: Every micro-task is strictly bounded to 1 file (or a documentation pairing).
-- **5–30 Minute Execution**: Self-contained, algorithmic, behavioral, or documentation tasks.
-- **Zero Production Risk**: No database migrations, no auth changes, no financial state risk.
-- **100% Local Offline Verification**: Verified locally with `npm test` across all 112 test suites.
-
-### 🏛️ Contributors Hall of Fame (55 Total Community Contributors)
-Every merged pull request is permanently honored in [CONTRIBUTORS.md](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) and on the [GitHub Contributors Graph](https://github.com/TheVicky1/Pact_OS/graphs/contributors).
-
-See the [Contributing Guide](15-Contributing) and [Contributor Journey](16-Contributor-Journey) to start contributing!
+<sub>**Keywords & Topics:** `personal-operating-system` · `productivity-app` · `self-hosted` · `time-blocking` · `habit-tracker` · `accountability-app` · `nextjs-16` · `react-19` · `typescript` · `supabase` · `postgresql` · `tailwindcss-v4` · `docker` · `open-source` · `good-first-issue` · `hacktoberfest`</sub>
