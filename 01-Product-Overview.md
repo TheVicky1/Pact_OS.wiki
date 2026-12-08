@@ -1,10 +1,12 @@
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="48" height="48" align="left" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+</p>
 
-# 01. Product Overview & Vision
+<h1 align="center">01. Product Overview &amp; Vision</h1>
 
-> **PACT OS: Open-Source Personal Operating System for Time-Blocking, Habits, Finance & Accountability**
-
-<br clear="left" />
+<p align="center">
+  <em>PACT OS: Open-Source Personal Operating System for Time-Blocking, Habits, Finance &amp; Accountability</em>
+</p>
 
 ---
 

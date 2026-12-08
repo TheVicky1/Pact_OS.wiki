@@ -1,10 +1,12 @@
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="48" height="48" align="left" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+</p>
 
-# 15. Contributor Guide & Onboarding
+<h1 align="center">15. Contributor Guide &amp; Onboarding</h1>
 
-> Complete guide for first-time and experienced open-source contributors joining PACT OS.
-
-<br clear="left" />
+<p align="center">
+  <em>Complete guide for first-time and experienced open-source contributors joining PACT OS.</em>
+</p>
 
 ---
 

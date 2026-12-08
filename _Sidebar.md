@@ -1,11 +1,13 @@
-<a href="https://github.com/TheVicky1/Pact_OS/wiki">
-  <img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Logo" width="32" height="32" align="left" />
-</a>
+<p align="center">
+  <a href="https://github.com/TheVicky1/Pact_OS/wiki">
+    <img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Logo" width="56" height="56" />
+  </a>
+</p>
 
-**PACT OS Wiki**  
-<sub>[Live App](https://pact-os.vercel.app) · [Repo](https://github.com/TheVicky1/Pact_OS) · [Issues](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)</sub>
-
-<br clear="left" />
+<p align="center">
+  <strong>PACT OS Wiki</strong><br />
+  <sub><a href="https://pact-os.vercel.app">Live App</a> · <a href="https://github.com/TheVicky1/Pact_OS">Repo</a> · <a href="https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22">Issues</a></sub>
+</p>
 
 ---
 

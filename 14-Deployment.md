@@ -1,10 +1,12 @@
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="48" height="48" align="left" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+</p>
 
-# 14. Production Deployment & Self-Hosting Runbook
+<h1 align="center">14. Production Deployment &amp; Self-Hosting Runbook</h1>
 
-> Step-by-step cloud deployment (Vercel + Supabase) and self-hosted Docker deployment instructions for PACT OS.
-
-<br clear="left" />
+<p align="center">
+  <em>Step-by-step cloud deployment (Vercel + Supabase) and self-hosted Docker deployment instructions for PACT OS.</em>
+</p>
 
 ---
 
