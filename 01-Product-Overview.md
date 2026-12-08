@@ -4,7 +4,7 @@
 
 # 01. Product Overview & Vision
 
-> **PACT OS — Open-Source Personal Operating System for Time-Blocking, Habits, Finance & Accountability**
+> **PACT OS: Open-Source Personal Operating System for Time-Blocking, Habits, Finance & Accountability**
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ## 🎯 Mission & Philosophy
 
-**PACT OS** is designed to solve the **Execution Gap**—the psychological disconnect between forming ambitious long-term goals and executing immediate daily habits.
+**PACT OS** is designed to solve the **Execution Gap**: the psychological disconnect between forming ambitious long-term goals and executing immediate daily habits.
 
 Most productivity apps fail because they rely exclusively on passive motivation or endless to-do checklists. PACT OS replaces passive list-making with **Server-Authoritative Commitments**:
 
@@ -108,7 +108,7 @@ sequenceDiagram
 
 ## 📚 Related Documentation Pages
 
-- [[Features & Subsystems|02-Features]] — Comprehensive breakdown of all 14 core OS modules.
-- [[System Architecture|03-Architecture]] — Server vs client boundaries and technical design.
-- [[Consequence Engine|09-Consequence-System]] — State machine rules and breach handling.
-- [[Development Guide|11-Development]] — Local setup and Docker quick start.
+- [[Features & Subsystems|02-Features]]: Comprehensive breakdown of all 14 core OS modules.
+- [[System Architecture|03-Architecture]]: Server vs client boundaries and technical design.
+- [[Consequence Engine|09-Consequence-System]]: State machine rules and breach handling.
+- [[Development Guide|11-Development]]: Local setup and Docker quick start.

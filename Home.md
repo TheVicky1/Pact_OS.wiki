@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo — Personal Operating System" width="96" height="96" />
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo - Personal Operating System" width="96" height="96" />
 
-# PACT OS — Open-Source Personal Operating System
+# PACT OS: Open-Source Personal Operating System
 
 **A System for Keeping Promises to Yourself.**  
 *Turn Intent Into Discipline.*
@@ -186,8 +186,8 @@ graph LR
 
 PACT OS is built to be one of the most welcoming **TypeScript / Next.js** repositories for first-time and experienced contributors alike:
 
-- **⚡ Zero-Database Local Verification**: Run all **112 test suites** offline with `npm test` — no cloud credentials needed.
-- **🎯 Micro-Contribution Standard**: **360+ scoped issues** across 9+ curated catalogs — most require editing **1 source file + 1 test file** in 5–30 minutes.
+- **⚡ Zero-Database Local Verification**: Run all **112 test suites** offline with `npm test` (no cloud credentials needed).
+- **🎯 Micro-Contribution Standard**: **360+ scoped issues** across 9+ curated catalogs; most require editing **1 source file + 1 test file** in 5-30 minutes.
 - **🚀 Fast Maintainer Reviews**: Priority review turnaround (target under 48 hours).
 - **🏛️ Permanent Recognition**: **67+ contributors** honored in [`CONTRIBUTORS.md`](https://github.com/TheVicky1/Pact_OS/blob/main/CONTRIBUTORS.md) and the [GitHub Contributors Graph](https://github.com/TheVicky1/Pact_OS/graphs/contributors).
 
