@@ -1,12 +1,10 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="48" height="48" align="left" />
 
 # 21. Frequently Asked Questions (FAQ)
 
 > Answers to common questions about PACT OS self-hosting, architecture, offline testing, and open-source contributions.
 
-</div>
+<br clear="left" />
 
 ---
 

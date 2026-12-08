@@ -1,11 +1,9 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram" width="36" height="36" />
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram" width="28" height="28" align="left" />
 
 **PACT OS**: *Plan. Track. Improve. Repeat.*  
 <sub>MIT Licensed · Built with Next.js 16, React 19, TypeScript & Supabase · [⭐ Star on GitHub](https://github.com/TheVicky1/Pact_OS)</sub>
 
-</div>
+<br clear="left" />
 
 | 🏛️ **Project Hub** | 🛠️ **Developer Docs** | 💬 **Community & Support** |
 | :--- | :--- | :--- |

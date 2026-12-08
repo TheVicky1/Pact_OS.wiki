@@ -1,12 +1,10 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="48" height="48" align="left" />
 
 # 11. Local Development Guide & Workflows
 
 > Developer setup instructions, local development commands, Docker setup, and offline verification for PACT OS.
 
-</div>
+<br clear="left" />
 
 ---
 

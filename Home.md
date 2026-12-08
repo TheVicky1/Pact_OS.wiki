@@ -1,30 +1,14 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo - Personal Operating System" width="96" height="96" />
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo - Personal Operating System" width="56" height="56" align="left" />
 
 # PACT OS: Open-Source Personal Operating System
 
-**A System for Keeping Promises to Yourself.**  
-*Turn Intent Into Discipline.*
+**A System for Keeping Promises to Yourself.** *Turn Intent Into Discipline.*
 
-[![Live App](https://img.shields.io/badge/Live_App-pact--os.vercel.app-000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://pact-os.vercel.app)
-[![CI](https://github.com/TheVicky1/Pact_OS/actions/workflows/ci.yml/badge.svg)](https://github.com/TheVicky1/Pact_OS/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-d4af37.svg?style=for-the-badge)](https://github.com/TheVicky1/Pact_OS/blob/main/LICENSE)
-[![Good First Issues](https://img.shields.io/github/issues/TheVicky1/Pact_OS/good%20first%20issue?style=for-the-badge&color=7057ff&label=Good%20First%20Issues)](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
-[![Hacktoberfest 2026](https://img.shields.io/badge/Hacktoberfest-2026-ff79c6.svg?style=for-the-badge&logo=hacktoberfest&logoColor=white)](https://hacktoberfest.com/)
-[![Contributors](https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37)](https://github.com/TheVicky1/Pact_OS/graphs/contributors)
+<br clear="left" />
 
-[![Next.js](https://img.shields.io/badge/Next.js-16.3-050505.svg?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19.2-050505.svg?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-050505.svg?style=for-the-badge&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-050505.svg?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
-[![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-050505.svg?style=for-the-badge&logo=supabase&logoColor=3ECF8E)](https://supabase.com/)
-
-<br />
+[![Live App](https://img.shields.io/badge/Live_App-pact--os.vercel.app-000000.svg?style=for-the-badge&logo=vercel&logoColor=white)](https://pact-os.vercel.app) [![CI](https://img.shields.io/github/actions/workflow/status/TheVicky1/Pact_OS/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI)](https://github.com/TheVicky1/Pact_OS/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-d4af37.svg?style=for-the-badge)](https://github.com/TheVicky1/Pact_OS/blob/main/LICENSE) [![Good First Issues](https://img.shields.io/github/issues/TheVicky1/Pact_OS/good%20first%20issue?style=for-the-badge&color=7057ff&label=Good%20First%20Issues)](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) [![Hacktoberfest 2026](https://img.shields.io/badge/Hacktoberfest-2026-ff79c6.svg?style=for-the-badge&logo=hacktoberfest&logoColor=white)](https://hacktoberfest.com/) [![Contributors](https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37)](https://github.com/TheVicky1/Pact_OS/graphs/contributors) [![Next.js](https://img.shields.io/badge/Next.js-16.3-050505.svg?style=for-the-badge&logo=next.js&logoColor=white)](https://nextjs.org/) [![React](https://img.shields.io/badge/React-19.2-050505.svg?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/) [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-050505.svg?style=for-the-badge&logo=typescript&logoColor=3178C6)](https://www.typescriptlang.org/) [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-050505.svg?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/) [![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-050505.svg?style=for-the-badge&logo=supabase&logoColor=3ECF8E)](https://supabase.com/)
 
 **[Live Demo](https://pact-os.vercel.app)** · **[Video Walkthrough](https://drive.google.com/drive/folders/1xGLSrxhbWLSaos2wKePvCGBnK0MoVRdQ?usp=sharing)** · **[Quick Start](#-quick-start--self-hosting)** · **[Core Features](#-14-integrated-subsystems)** · **[Architecture](#%EF%B8%8F-production-technology-stack)** · **[Good First Issues](https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)** · **[FAQ](21-FAQ)**
-
-</div>
 
 ---
 

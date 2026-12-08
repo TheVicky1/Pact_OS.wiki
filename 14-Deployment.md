@@ -1,12 +1,10 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="64" height="64" />
+<img src="https://raw.githubusercontent.com/TheVicky1/Pact_OS/main/public/brand/pact-logo.png" alt="PACT OS Monogram Logo" width="48" height="48" align="left" />
 
 # 14. Production Deployment & Self-Hosting Runbook
 
 > Step-by-step cloud deployment (Vercel + Supabase) and self-hosted Docker deployment instructions for PACT OS.
 
-</div>
+<br clear="left" />
 
 ---
 
