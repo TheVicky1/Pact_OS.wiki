@@ -13,8 +13,14 @@
   <a href="https://pact-os.vercel.app"><img src="https://img.shields.io/badge/Live_App-pact--os.vercel.app-000000.svg?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" /></a>
   <a href="https://github.com/TheVicky1/Pact_OS/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/TheVicky1/Pact_OS/ci.yml?style=for-the-badge&logo=githubactions&logoColor=white&label=CI" alt="CI" /></a>
   <a href="https://github.com/TheVicky1/Pact_OS/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-d4af37.svg?style=for-the-badge" alt="MIT License" /></a>
-  <a href="https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/TheVicky1/Pact_OS/good%20first%20issue?style=for-the-badge&color=7057ff&label=Good%20First%20Issues" alt="Good First Issues" /></a>
+  <a href="14-Deployment"><img src="https://img.shields.io/badge/Docker-Self--Hosted-2496ED.svg?style=for-the-badge&logo=docker&logoColor=white" alt="Docker Self-Hosted" /></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/TheVicky1/Pact_OS/graphs/contributors"><img src="https://img.shields.io/github/contributors/TheVicky1/Pact_OS?style=for-the-badge&color=d4af37" alt="Contributors" /></a>
+  <a href="https://github.com/TheVicky1/Pact_OS/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22"><img src="https://img.shields.io/github/issues/TheVicky1/Pact_OS/good%20first%20issue?style=for-the-badge&color=7057ff&label=Good%20First%20Issues" alt="Good First Issues" /></a>
+  <a href="https://hacktoberfest.com/"><img src="https://img.shields.io/badge/Hacktoberfest-2026-ff79c6.svg?style=for-the-badge&logo=hacktoberfest&logoColor=white" alt="Hacktoberfest 2026" /></a>
+  <a href="15-Contributing"><img src="https://img.shields.io/badge/PRs-Welcome-0e8a16.svg?style=for-the-badge" alt="PRs Welcome" /></a>
 </p>
 
 <p align="center">
